@@ -59,10 +59,11 @@ section h3 {
 
 .activity-card {
   margin-bottom: 15px;
-  padding: 15px;
-  border: 1px solid #ddd;
-  border-radius: 5px;
-  background-color: #f9f9f9;
+  padding: 18px;
+  border: 1px solid #e0e4ef;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #ffffff 0%, #f8f9ff 100%);
+  box-shadow: 0 3px 10px rgba(26, 35, 126, 0.08);
 }
 
 .activity-card h4 {
@@ -72,6 +73,88 @@ section h3 {
 
 .activity-card p {
   margin-bottom: 8px;
+}
+
+.activity-description {
+  color: #4a4a4a;
+}
+
+.activity-detail {
+  font-size: 14px;
+}
+
+.availability {
+  color: #2e7d32;
+}
+
+.participants-section {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid #e3e6f1;
+}
+
+.participants-section h5 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  color: #343b73;
+  font-size: 14px;
+}
+
+.participants-section h5 span {
+  color: #73779a;
+  font-size: 12px;
+  font-weight: normal;
+}
+
+.participants-list {
+  display: grid;
+  gap: 6px;
+}
+
+.participant {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 38px;
+  padding: 7px 8px 7px 12px;
+  border: 1px solid #e7e9f3;
+  border-radius: 7px;
+  background-color: #ffffff;
+}
+
+.participant-email {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  color: #454545;
+  font-size: 14px;
+}
+
+.delete-participant {
+  flex: 0 0 28px;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border-radius: 50%;
+  background-color: #fff1f1;
+  color: #c62828;
+  font-size: 20px;
+  line-height: 26px;
+  text-align: center;
+}
+
+.delete-participant:hover {
+  background-color: #c62828;
+  color: #ffffff;
+}
+
+.participants-empty {
+  margin: 4px 0 0;
+  color: #888;
+  font-size: 13px;
+  font-style: italic;
 }
 
 .form-group {
